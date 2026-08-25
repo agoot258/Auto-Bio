@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Autobiography — Rey Froilan Agoot </title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/css/style.css" />
+</head>
+<body>
+  <header class="hero" role="banner" aria-label="Hero">
+    <div class="hero-inner container">
+      <div class="hero-profile">
+        
+        <div>
+          <h1 class="hero-name">Rey Froilan Agoot</h1>
+          <p class="hero-tag">• Builder • Curious Soul</p>
+        </div>
+      </div>
+      <nav class="hero-meta" aria-label="Personal details">
+        <p><strong>Born:</strong> [November 14, 2006]</p>
+        <p><strong>From:</strong> [Meycauayan, Philippines]</p>
+      </nav>
+    </div>
+    <svg class="hero-decor" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+      <polygon points="0,0 100,0 100,60" />
+    </svg>
+  </header>
+
+  <main class="container" id="main" role="main">
+    <section class="about card" aria-labelledby="about-heading">
+      <h2 id="about-heading">About Me</h2>
+      <p class="lead">
+        Hi — Im Rey Froilan Agoot, an ACT student at DATAMEX
+        who enjoys programming, game development, and exploring new technologies.
+        Im passionate about creating immersive game experiences, improving my coding skills,
+        and turning creative ideas into digital projects.
+      </p>
+    </section>
+
+    <section class="layout two-col">
+      <article class="card" aria-labelledby="story-heading">
+        <h2 id="story-heading">My Story</h2>
+
+        <div class="timeline" aria-label="Timeline of life events">
+          <div class="timeline-line" aria-hidden="true"></div>
+
+          <div class="timeline-item">
+            <div class="time">2015-2019 — Early years</div>
+            <div class="bubble">
+              <h3>Early Life</h3>
+              <p>
+                I grew up with a strong curiosity about technology and how things work. 
+                From a young age, I enjoyed exploring computers, playing games, and learning new things. 
+                These early interests inspired my passion for programming and eventually led me to pursue Information Technology.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="time">2023-2026 — Education</div>
+            <div class="bubble">
+              <h3>Education</h3>
+              <p>
+              I studied Information Technology,
+              where I developed skills in programming, web development, databases, and software development.
+              I also worked on projects using C++, C#, HTML/CSS, and SQL, which improved my problem-solving and programming skills.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="time"> Now — Present</div>
+            <div class="bubble">
+              <h3>Today</h3>
+              <p>
+                I am currently an Information Technology student at DATAMEX, 
+                where I continue to develop my skills in programming, web development, and game development. 
+                I am focused on learning new technologies and preparing myself for a future career in the tech industry.
+              </p>
+            </div>
+          </div>
+
+
+      <aside class="card side" aria-labelledby="side-heading">
+        <h2 id="side-heading">Quick facts</h2>
+        <dl class="facts">
+          <dt>Hobbies</dt><dd>Playing games, Reading</dd>
+          <dt>Languages</dt><dd> Filipino, English</dd>
+          <dt>Contact</dt><dd><a href="mailto:you@example.com">reyfroilanagoot@gmail.com</a></dd>
+        </dl>
+
+      </aside>
+    </section>
+
+
+    <footer class="site-footer card" role="contentinfo">
+      <p>© <span id="year"></span> <strong>Rey Froilan Agoot</strong>. Made with care.</p>
+    </footer>
+  </main>
+
+  <script>
+    // Keep year current
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
